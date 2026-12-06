@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiny Grid: Privacy Policy &amp; Support</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <style>
   :root {
     color-scheme: light dark;
@@ -14,6 +16,7 @@
     --muted: #706981;
     --accent: #7455DF;
     --line: rgba(38, 35, 58, 0.12);
+    --shadow: 0 4px 14px rgba(38, 35, 58, 0.14);
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -24,6 +27,7 @@
       --muted: #B4A9C5;
       --accent: #A98AF6;
       --line: rgba(243, 239, 250, 0.14);
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
     }
   }
   * { box-sizing: border-box; }
@@ -31,86 +35,86 @@
     margin: 0;
     background: var(--paper);
     color: var(--ink);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, ui-rounded, "SF Pro Rounded", "Segoe UI", sans-serif;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, ui-rounded, "SF Pro Rounded", "Segoe UI", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   main {
-    max-width: 680px;
+    max-width: 640px;
     margin: 0 auto;
-    padding: 36px 20px 64px;
+    padding: 40px 20px 56px;
   }
-  nav {
+  header {
     display: flex;
+    align-items: center;
     gap: 16px;
     margin-bottom: 24px;
-    font-size: 14px;
-    font-weight: 600;
   }
-  nav a {
-    color: var(--accent);
-    text-decoration: none;
+  .logo {
+    display: block;
+    width: 64px;
+    height: 64px;
+    border-radius: 15px;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    flex-shrink: 0;
   }
-  nav a:hover { text-decoration: underline; }
   h1 {
-    font-size: 28px;
-    line-height: 1.25;
-    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.2;
+    margin: 0 0 4px;
   }
-  .updated {
+  .subtitle {
     color: var(--muted);
-    font-size: 13px;
-    margin: 0 0 24px;
+    font-size: 14px;
+    margin: 0;
   }
   h2 {
-    font-size: 19px;
-    margin: 28px 0 8px;
-  }
-  h3 {
-    font-size: 16px;
-    margin: 18px 0 6px;
+    font-size: 18px;
+    margin: 0 0 8px;
   }
   p, li {
     color: var(--body);
-    margin: 0 0 12px;
+    margin: 0 0 10px;
   }
   ul {
-    padding-left: 20px;
-    margin: 0 0 14px;
+    padding-left: 18px;
+    margin: 0;
   }
-  li { margin-bottom: 8px; }
+  li:last-child, p:last-child { margin-bottom: 0; }
   strong { color: var(--ink); }
-  a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
   code {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.92em;
+    font-size: 0.9em;
   }
   .card {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 18px;
     padding: 20px 22px;
-    margin: 20px 0 28px;
+    margin-bottom: 16px;
   }
-  .card h2:first-child { margin-top: 0; }
-  .card p:last-child, .card ul:last-child { margin-bottom: 0; }
   footer {
-    margin-top: 40px;
-    padding-top: 18px;
-    border-top: 1px solid var(--line);
+    margin-top: 28px;
     color: var(--muted);
     font-size: 13px;
+    text-align: center;
   }
 </style>
 </head>
 <body>
 <main>
-  <nav aria-label="Page sections">
-    <a href="#privacy">Privacy Policy</a>
-    <a href="#support">Support</a>
-  </nav>
-
-  <h1>Tiny Grid: Privacy Policy &amp; Support</h1>
-  <p class="updated">Last updated: December 5, 2026</p>
+  <header>
+    <picture>
+      <source srcset="icon-dark.png" media="(prefers-color-scheme: dark)">
+      <img class="logo" src="icon.png" alt="Tiny Grid app icon" width="64" height="64">
+    </picture>
+    <div>
+      <h1>Tiny Grid</h1>
+      <p class="subtitle">Privacy Policy &amp; Support &middot; Updated Dec 5, 2026</p>
+    </div>
+  </header>
 
   <section id="privacy" aria-labelledby="privacy-heading">
     <div class="card">
@@ -118,38 +122,22 @@
       <p>Tiny Grid (Tiny Grid - Pixel Art) is a local-first pixel art studio and animator for iPhone and iPad. There are no developer servers, no accounts, no analytics, no advertising identifiers, and no tracking. <strong>The developer collects nothing.</strong> The App Store privacy label reads "Data Not Collected", and it is accurate.</p>
     </div>
 
-    <h2>What stays on your device</h2>
-    <p>All of your pixel art projects, frames, layers, per-frame drawing history timelapses, custom palettes, reference photos, and studio preferences are stored locally on your device. Home Screen widgets read compact local snapshots stored in a private App Group container shared only between Tiny Grid and its widget extension. Nothing is uploaded to any developer server.</p>
-
-    <h2>Photos, files, and exporting</h2>
-    <ul>
-      <li><strong>Import image &amp; reference photos:</strong> Tiny Grid uses Apple's system photo picker and Files picker. The app never asks for permission to read your full Photo Library and receives only the specific image you choose.</li>
-      <li><strong>Save to Photos:</strong> Tapping Save to Photos requests add-only Photos permission strictly to save your exported PNG images, animated GIFs, or MP4 videos to your library.</li>
-      <li><strong>Share &amp; project files:</strong> Tapping Share uses the iOS Share Sheet without requesting Photos permission. You can export and share editable <code>.tinygrid</code> project files or open them from Files, AirDrop, or Messages. Any destination app or service you share to handles that copy under its own privacy policy.</li>
-    </ul>
-
-    <h2>Optional Tip Jar</h2>
-    <p>Tiny Grid is free, with all tools unlocked and no subscriptions or ads. The optional one-time Tip Jar uses Apple's In-App Purchase system. Payments are processed entirely by Apple under Apple's privacy policy. Transactions are verified on your device, tips unlock nothing in the app, and the developer never sees your payment details or personal information.</p>
-
-    <h2>Retention and deletion</h2>
-    <p>Your artwork stays on your device until you delete a project, frame, or layer inside Tiny Grid or uninstall the app. Uninstalling Tiny Grid removes all local projects, drawing histories, reference photos, and widget snapshots. Images, videos, or <code>.tinygrid</code> backups you saved to Photos or Files remain wherever you placed them and can be managed or deleted there.</p>
-
-    <h2>Support emails</h2>
-    <p>If you email <a href="mailto:tinygrid.app@gmail.com">tinygrid.app@gmail.com</a>, your email address and message are used solely to respond and help with your question. Our email provider processes that correspondence, and you may ask to have your support messages deleted at any time.</p>
+    <div class="card">
+      <h2>Details</h2>
+      <ul>
+        <li><strong>On-device storage:</strong> Projects, frames, layers, palettes, drawing histories, and widget snapshots stay locally on your device. Deleting the app removes them.</li>
+        <li><strong>Photos &amp; files:</strong> Image import uses Apple's system pickers without reading your full Photo Library. Save to Photos requests add-only permission to save PNG, GIF, or MP4 exports. Share uses the iOS Share Sheet.</li>
+        <li><strong>Optional Tip Jar:</strong> All features are free. Optional tips are processed by Apple via In-App Purchase; the developer never sees your payment or personal info.</li>
+        <li><strong>Support email:</strong> Emails sent to <a href="mailto:tinygrid.app@gmail.com">tinygrid.app@gmail.com</a> are used only to respond to you and can be deleted on request.</li>
+      </ul>
+    </div>
   </section>
 
   <section id="support" aria-labelledby="support-heading">
     <div class="card">
       <h2 id="support-heading">Support</h2>
-      <p>Questions, feedback, or bug reports? Email <a href="mailto:tinygrid.app@gmail.com">tinygrid.app@gmail.com</a>. If you are reporting a bug, including your device model, iOS or iPadOS version, and what you were doing helps a lot.</p>
-
-      <h3>Quick help</h3>
-      <ul>
-        <li><strong>Back up or transfer artwork:</strong> Tap the Export button in the top bar and choose <strong>Project</strong> to save or share a <code>.tinygrid</code> file with your frames, layers, and optional drawing history.</li>
-        <li><strong>Add a Home Screen widget:</strong> Touch and hold your Home Screen, tap <strong>Edit &gt; Add Widget</strong>, and search for <strong>Tiny Grid</strong>. Touch and hold the widget and tap <strong>Edit Widget</strong> to pick a project, frame, backdrop, or tap action.</li>
-        <li><strong>Import PNGs or photos:</strong> Open the project title menu (or <strong>Projects</strong>) and tap <strong>Import image</strong> to import exact 1:1 pixel art (up to 256 x 256) or downscale a photo into a new project or layer. To trace over a photo instead, add a reference photo under <strong>Canvas settings</strong>.</li>
-        <li><strong>Tips &amp; shortcuts:</strong> Open the project title menu and tap <strong>Tips</strong> anytime for a full walkthrough of tools, layers, frames, Apple Pencil gestures, and iPad keyboard shortcuts.</li>
-      </ul>
+      <p>Questions, feedback, or bugs? Email <a href="mailto:tinygrid.app@gmail.com">tinygrid.app@gmail.com</a>.</p>
+      <p>For quick guides on tools, layers, Home Screen widgets, and <code>.tinygrid</code> backups, open the project title menu in Tiny Grid and tap <strong>Tips</strong> or <strong>Home Screen widgets</strong>.</p>
     </div>
   </section>
 
